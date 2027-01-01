@@ -19,8 +19,6 @@ there are 3 motors. one will be a small stepper motor in the back, and that moto
 <img width="829" height="593" alt="Screenshot 2027-01-01 at 2 58 59 PM" src="https://github.com/user-attachments/assets/2f73066f-1214-4e7f-8e74-5e85daf74808" />
 ^ gears
 
-<img width="577" height="447" alt="Screenshot 2027-01-01 at 2 59 36 PM" src="https://github.com/user-attachments/assets/e24e57e3-38bc-4027-94b1-ff5a4129d05c" />
-^ petri dish holder
 
 ## bom
 | Item | Qty | Supplier | Cost/Item | Total Cost | Link |
